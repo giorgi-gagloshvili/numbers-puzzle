@@ -1,0 +1,23 @@
+@font-face {
+  font-family: "outfit";
+  src: url(./assets/fonts/Outfit-Medium.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "outfit", sans-serif;
+}
+
+h1,
+p {
+  font-size: 32px;
+  font-family: "outfit", sans-serif;
+}
+canvas {
+  cursor: pointer;
+}
